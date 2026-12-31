@@ -15,7 +15,7 @@
     "sanity"
   ],
   "dependencies": {
-    "@portabletext/react": "^8.0.1",
+    "@portabletext/react": "^8.0.3",
     "@sanity/client": "^8.17.0",
     "@sanity/code-input": "^7.3.16",
     "@sanity/image-url": "^2.2.0",
