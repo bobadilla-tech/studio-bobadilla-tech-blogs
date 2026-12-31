@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@sanity/eslint-config-studio": "^6.0.0",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "eslint": "^9.28",
     "prettier": "^3.10",
     "typescript": "^5.8"
